@@ -1,17 +1,32 @@
 # companion-module-jubilatesoftware-zionworx
 
-Bitfocus Companion module for ZionWorx 5 (Jubilate Software). See [HELP.md](./companion/HELP.md) and
-[LICENSE](./LICENSE).
+A [Bitfocus Companion](https://bitfocus.io/companion) module for ZionWorx 5, the church presentation software from
+Jubilate Software. It controls slides, playlist items, the output mode (Logo, Blank, Hide Text, Go Live), Live
+Camera, media and volume, and lights buttons from what ZionWorx is showing.
 
-The ZionWorx side (the HTTP control API, its OpenAPI spec and the plan for this module) lives in the ZionWorx
-source tree: `common\WebRemote\HTTP_API.md`, `openapi.yaml` and `Companion_Plan.md` (step 5, M0-M6).
+It talks to ZionWorx over its HTTP control API (v1) on the local network, with an API client token made in
+ZionWorx's Web Remote window. Setup, presets, actions, feedbacks and variables are described in
+[HELP.md](./companion/HELP.md).
 
-## Getting started
+## Requirements
 
-Executing a `yarn` command should perform all necessary steps to develop the module, if it does not then follow the steps below.
+- ZionWorx 5 Beta 7 (5.0.0.7) or later
+- Companion 5.0 or later
 
-The module can be built once with `yarn build`. This should be enough to get the module to be loadable by companion.
+## Developing
 
-While developing the module, by using `yarn dev` the compiler will be run in watch mode to recompile the files on change.
+Running `yarn` installs everything needed. Then:
 
-`yarn package` builds the `.tgz` that testers install with Companion's Modules → Import module package.
+- `yarn build` builds the module once, enough for Companion to load it from its developer modules folder.
+- `yarn dev` rebuilds on every change.
+- `yarn lint` checks the code.
+- `yarn package` builds the `.tgz` that Companion installs with Modules → Import module package.
+
+## Issues
+
+Report problems and requests in this repository's
+[issues](https://github.com/bitfocus/companion-module-jubilatesoftware-zionworx/issues).
+
+## Licence
+
+MIT, see [LICENSE](./LICENSE).

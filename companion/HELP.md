@@ -6,6 +6,8 @@ Controls ZionWorx 5 (Jubilate Software) over its control API on your local netwo
 output mode (Logo, Blank, Hide Text, Go Live), Live Camera, media and volume. Buttons light up from what
 ZionWorx is showing, and they can show the live title, slide, times and more.
 
+Needs ZionWorx 5 Beta 7 (5.0.0.7) or later.
+
 ### Setting up ZionWorx
 
 1. In ZionWorx, open **Web Remote** and tick **Active**. The window shows the PC's address and the port (normally
@@ -53,9 +55,6 @@ is not connected.
 | Volume          | Up / down in steps of 5 %, or set to a percentage, as the volume bar in ZionWorx (saved with the item): the attached audio's where the item has some, else a video or audio item's own. Changing it unmutes           |
 | Mute            | Toggle, mute or unmute the same audio. Not saved: the next item starts unmuted                                                                                                                                        |
 | Auto-advance    | Play / Pause, Play or Pause the live item's slide timer: an image show with Auto Advance on, a PowerPoint using its slide timings. Separate from its media, so pictures and soundtrack can be paused apart            |
-
-Older ZionWorx builds (Beta 6 and earlier) control a video or audio item only, and answer the Auto-advance action
-with "too old".
 
 Slide and item numbers, and the volume, accept a variable: switch the field to an expression.
 
